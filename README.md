@@ -19,7 +19,7 @@ I'm a Computer Science student passionate about building intelligent systems usi
 - 🌱 Exploring **AI tools, automation, and open-source projects**
 - 💡 Interested in **Data Analysis, ML models, and AI-powered applications**
 - 🤝 Open to **collaborating on beginner-friendly Python or AI projects**
-- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/ahtsham9116)**
+- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/m-ahtsham-javed)**
 
 ---
 
