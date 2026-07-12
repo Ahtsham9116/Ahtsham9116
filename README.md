@@ -1,73 +1,51 @@
-<h1 align="center">Hi, I'm Muhammad Ahtsham Javed 👋</h1>
+<h1 align="center">Hi, I'm Ahtsham 👋</h1>
+<h3 align="center">Final-year CS student in Faisalabad, Pakistan — building toward DevOps / AI Engineering</h3>
 
 <p align="center">
-  🎓 CS Student &nbsp;|&nbsp; 🐍 Python & AI/ML Enthusiast &nbsp;|&nbsp; 📍 Faisalabad, Pakistan
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahtsham9116"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Ahtsham9116&color=blueviolet&style=for-the-badge&label=Profile+Views" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Open+to+Remote+Work+%7C+Python+%7C+AI;Building+towards+AI+Engineering+and+Cloud;Germany+2027&font=Fira+Code&center=true&width=520&height=40&color=8B1E3F&vCenter=true&size=18&pause=1800">
 </p>
 
 ---
 
-## 🙋‍♂️ About Me
+### 🔭 Currently building
+**WeatherLog CLI** — a Python command-line tool that pulls live weather data from a public API and stores search history locally with SQLite. *(link goes here once pushed)*
 
-I'm a Computer Science student passionate about building intelligent systems using Python, Data Science, and AI/ML. I love turning raw data into meaningful insights and exploring how machine learning can solve real-world problems.
+### 🌱 Currently learning
+Python (intermediate) · SQL · Git & GitHub · Linux fundamentals
 
-- 🔭 Currently learning **Python, Data Science & Machine Learning**
-- 🌱 Exploring **AI tools, automation, and open-source projects**
-- 💡 Interested in **Data Analysis, ML models, and AI-powered applications**
-- 🤝 Open to **collaborating on beginner-friendly Python or AI projects**
-- 📫 Reach me on **[LinkedIn](https://www.linkedin.com/in/m-ahtsham-javed)**
-
----
-
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### 🎯 Goals
+- Land a remote junior role in software / DevOps
+- Pursue a Master's degree in Germany (targeting 2027)
+- Build toward an AI-powered SaaS product, long-term
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahtsham9116&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahtsham9116&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahtsham9116&theme=tokyonight&hide_border=true" width="60%" />
+### 🛠️ Tech Stack
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black">
 </p>
 
 ---
 
-## 🚀 What I'm Working Towards
+### 📊 GitHub Stats
 
-```python
-goals = {
-    "short_term": ["Complete Python fundamentals", "Build my first ML project"],
-    "long_term":  ["Contribute to open source", "Land a data/AI internship"],
-    "learning":   ["Machine Learning", "Deep Learning", "Data Visualization"]
-}
-```
-
----
-
-## 📈 Activity Graph
+<table>
+<tr>
+<td><img src="https://github-readme-stats.vercel.app/api?username=Ahtsham9116&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=8B1E3F&icon_color=8B1E3F&text_color=6b7280" /></td>
+<td><img src="https://streak-stats.demolab.com/?user=Ahtsham9116&hide_border=true&background=00000000&ring=8B1E3F&fire=8B1E3F&currStreakLabel=8B1E3F&sideNums=6b7280&sideLabels=6b7280&dates=6b7280" /></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahtsham9116&theme=tokyo-night&hide_border=true" width="95%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahtsham9116&layout=compact&hide_border=true&bg_color=00000000&title_color=8B1E3F&text_color=6b7280" />
 </p>
 
 ---
 
-<p align="center">
-  ✨ <i>"Every expert was once a beginner."</i> ✨
-</p>
+### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-ahtsham-javed)
+
+<sub>Building in public. This profile updates as I ship new projects.</sub>
